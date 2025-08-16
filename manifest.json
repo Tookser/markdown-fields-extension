@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown Editor",
+  "version": "1.0",
+  "description": "Markdown editor with HTML preview for text inputs",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["popup.html", "popup.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_title": "Markdown Editor"
+  }
+} 
